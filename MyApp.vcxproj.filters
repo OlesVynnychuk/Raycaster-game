@@ -1,0 +1,128 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{9d00fc51-cbd7-4f03-b546-6558fa1f675c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\input">
+      <UniqueIdentifier>{703ce13a-8c65-4002-b95f-5470eb285f2b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render">
+      <UniqueIdentifier>{fa113cb3-2d20-4ba6-af4f-c7fd773065db}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\world">
+      <UniqueIdentifier>{a31e0813-5bfb-4644-a653-d4129cf29f71}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\input\headers">
+      <UniqueIdentifier>{fdac594f-d6d0-44e7-b728-11b97a1f752e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render\headers">
+      <UniqueIdentifier>{a1cf10c0-6abf-4e93-9cc7-f8e0a2b2914c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\input\cpps">
+      <UniqueIdentifier>{9b10c741-a47b-4716-b7ac-130436a41376}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render\cpps">
+      <UniqueIdentifier>{d1b859a1-10e9-4cb7-9d9c-931e7182aff5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Game">
+      <UniqueIdentifier>{3f753acf-dc5c-4997-85af-35bc295d2291}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Game\headers">
+      <UniqueIdentifier>{1f7215b1-b965-498d-aefb-76852ef04cd1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Game\cpps">
+      <UniqueIdentifier>{b6fed4d8-7fdf-4b94-92e7-78014e54dd8a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\headers">
+      <UniqueIdentifier>{c4e8ffac-256b-4baa-8522-ca794dcf2195}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\cpps">
+      <UniqueIdentifier>{b0ef886e-b58a-4692-8aee-353f1927d468}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Map.cpp">
+      <Filter>src\world</Filter>
+    </ClCompile>
+    <ClCompile Include="FlashlightDrawer.cpp">
+      <Filter>src\render\cpps</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface.cpp">
+      <Filter>src\render\cpps</Filter>
+    </ClCompile>
+    <ClCompile Include="MapDrawer.cpp">
+      <Filter>src\render\cpps</Filter>
+    </ClCompile>
+    <ClCompile Include="Keyboard.cpp">
+      <Filter>src\input\cpps</Filter>
+    </ClCompile>
+    <ClCompile Include="Mouse.cpp">
+      <Filter>src\input\cpps</Filter>
+    </ClCompile>
+    <ClCompile Include="WorldDrawer.cpp">
+      <Filter>src\render\cpps</Filter>
+    </ClCompile>
+    <ClCompile Include="Game.cpp">
+      <Filter>src\Game\cpps</Filter>
+    </ClCompile>
+    <ClCompile Include="Player.cpp">
+      <Filter>src\Game\cpps</Filter>
+    </ClCompile>
+    <ClCompile Include="Screen.cpp">
+      <Filter>src\Game\cpps</Filter>
+    </ClCompile>
+    <ClCompile Include="Config.cpp">
+      <Filter>Source Files\cpps</Filter>
+    </ClCompile>
+    <ClCompile Include="gaim.cpp">
+      <Filter>Source Files\cpps</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Map.h">
+      <Filter>src\world</Filter>
+    </ClInclude>
+    <ClInclude Include="FlashlightDrawer.h">
+      <Filter>src\render\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface.h">
+      <Filter>src\render\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="MapDrawer.h">
+      <Filter>src\render\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="WorldDrawer.h">
+      <Filter>src\render\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Keyboard.h">
+      <Filter>src\input\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Mouse.h">
+      <Filter>src\input\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Game.h">
+      <Filter>src\Game\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Player.h">
+      <Filter>src\Game\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Screen.h">
+      <Filter>src\Game\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Config.h">
+      <Filter>Source Files\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="GLSetup.h">
+      <Filter>Source Files\headers</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
